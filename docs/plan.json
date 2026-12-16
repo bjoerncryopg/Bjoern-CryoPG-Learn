@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "project": "Bjoern CryoPG Learn",
+  "repository": "bjoerncryopg/Bjoern-CryoPG-Learn",
+  "lead": "ASTRA",
+  "baseline_revision": "fba2f3b27adc28d52e42f3123e0d7e3c51ada8fe",
+  "status": "AUTHORED",
+  "languages": ["de", "en"],
+  "components": [
+    "documentation",
+    "open-source-app",
+    "agentic-workflows",
+    "ai-routines",
+    "skills",
+    "profiles",
+    "design-system",
+    "learning-content",
+    "multilingual"
+  ],
+  "phases": [
+    {"id": "phase-0-plan", "title": "Plan", "lead": "ASTRA", "status": "AUTHORED", "gate": "Plan im Repo, Tests grün"},
+    {"id": "phase-1-foundation", "title": "Foundation", "lead": "ASTRA", "status": "BLOCKED", "gate": "Lizenz freigegeben"},
+    {"id": "phase-2-design-system", "title": "Design System", "lead": "PIXEL", "status": "PROPOSED", "gate": "Kontrast und Tastatur geprüft"},
+    {"id": "phase-3-content-core", "title": "Content Core", "lead": "CURATOR", "status": "PROPOSED", "gate": "Review und Quellen"},
+    {"id": "phase-4-catalogs", "title": "Catalogs", "lead": "FORGE", "status": "PROPOSED", "gate": "Schema-Tests grün"},
+    {"id": "phase-5-app-mvp", "title": "App MVP", "lead": "BUILDER", "status": "NOT_RUN", "gate": "Mobile und Desktop Smoke-Test"},
+    {"id": "phase-6-muse-app", "title": "Muse App", "lead": "BUILDER", "status": "NOT_RUN", "gate": "Audit und Nutzerprobe"},
+    {"id": "phase-7-community", "title": "Community", "lead": "SUPPORT", "status": "PROPOSED", "gate": "Moderationsregeln"},
+    {"id": "phase-8-release", "title": "Release", "lead": "ASTRA", "status": "NOT_RUN", "gate": "Release Gate VERIFIED"}
+  ],
+  "to_confirm": [
+    "license",
+    "target-audience",
+    "platform-priority",
+    "languages-after-de-en",
+    "accounts-and-cloud-sync",
+    "time-budget-release-channel"
+  ],
+  "evidence": [
+    {"claim": "Baseline enthält nur README.md", "status": "VERIFIED", "source": "GitHub get_file_contents 2026-12-16"},
+    {"claim": "App-Implementierung", "status": "NOT_RUN", "source": "Phase 0 ist nur Planung"},
+    {"claim": "Open-Source-Lizenz", "status": "BLOCKED", "source": "Lizenzentscheidung [to confirm]"}
+  ]
+}
