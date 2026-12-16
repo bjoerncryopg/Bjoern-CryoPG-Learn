@@ -29,5 +29,10 @@
   "copied": "Copied",
   "correct": "Correct. Evidence beats claims.",
   "wrong": "Not quite. Check the evidence requirement.",
-  "paths": "Learning paths"
+  "paths": "Learning paths",
+  "export": "Export progress",
+  "import": "Import progress",
+  "reset": "Reset progress",
+  "glossary": "Glossary",
+  "stats": "Statistics"
 }

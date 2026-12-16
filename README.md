@@ -8,7 +8,7 @@ Dokumentation · Open-Source-App · Agentic Workflows · AI Routines · Skills �
 
 </div>
 
-> **Status:** Phase 1–4 implementiert: MIT, DE/EN, Design System,
+> **Status:** Phase 1–8 vorbereitet: MIT, DE/EN, Design System,
 > Content Core, Catalogs und Web/PWA mit 53 vertieften Inhalten.
 > Muse App ist als Ziel bestätigt und folgt als eigene Phase.
 

@@ -74,14 +74,14 @@
       "id": "phase-7-community",
       "title": "Community",
       "lead": "SUPPORT",
-      "status": "PROPOSED",
+      "status": "AUTHORED",
       "gate": "Moderationsregeln"
     },
     {
       "id": "phase-8-release",
       "title": "Release",
       "lead": "ASTRA",
-      "status": "NOT_RUN",
+      "status": "AUTHORED",
       "gate": "Release Gate VERIFIED"
     }
   ],
@@ -115,6 +115,11 @@
       "claim": "Phase 2-4 Design, Content und Catalogs vertieft",
       "status": "AUTHORED",
       "source": "Patch mit Komponentenregistry, Lernpfaden, Glossar, Quiz und Gates"
+    },
+    {
+      "claim": "Phase 5, 7 und 8 als App-MVP, Community und Release-Paket",
+      "status": "AUTHORED",
+      "source": "Patch mit Export/Import, Templates, Changelog und Release-Gate"
     }
   ],
   "license": "MIT",

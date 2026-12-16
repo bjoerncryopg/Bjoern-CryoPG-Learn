@@ -1,0 +1,23 @@
+name: Content proposal
+description: Propose a lesson, workflow, routine, skill or profile
+title: "[Content] "
+labels: [content]
+body:
+  - type: dropdown
+    id: type
+    attributes: {label: Type, options: [lesson, workflow, routine, skill, profile, translation]}
+    validations: {required: true}
+  - type: textarea
+    id: goal
+    attributes: {label: Goal and audience}
+    validations: {required: true}
+  - type: textarea
+    id: evidence
+    attributes: {label: Sources or evidence}
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - {label: DE and EN included or translation status marked, required: true}
+        - {label: No secrets or private data, required: true}

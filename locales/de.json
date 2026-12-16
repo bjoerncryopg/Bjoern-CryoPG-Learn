@@ -29,5 +29,10 @@
   "copied": "Kopiert",
   "correct": "Richtig. Evidenz schlägt Behauptung.",
   "wrong": "Nicht ganz. Prüfe die Evidenz-Anforderung.",
-  "paths": "Lernpfade"
+  "paths": "Lernpfade",
+  "export": "Fortschritt exportieren",
+  "import": "Fortschritt importieren",
+  "reset": "Fortschritt zurücksetzen",
+  "glossary": "Glossar",
+  "stats": "Statistik"
 }

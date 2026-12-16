@@ -1,16 +1,16 @@
-const state={paths:[],lang:localStorage.getItem('cryopg-lang')||'de',items:[],strings:{},done:new Set(JSON.parse(localStorage.getItem('cryopg-done')||'[]')),fav:new Set(JSON.parse(localStorage.getItem('cryopg-fav')||'[]'))};
+const state={paths:[],glossary:[],lang:localStorage.getItem('cryopg-lang')||'de',items:[],strings:{},done:new Set(JSON.parse(localStorage.getItem('cryopg-done')||'[]')),fav:new Set(JSON.parse(localStorage.getItem('cryopg-fav')||'[]'))};
 const $=id=>document.getElementById(id);
 const types=['lesson','workflow','routine','skill','profile'];
 function save(){localStorage.setItem('cryopg-done',JSON.stringify([...state.done]));localStorage.setItem('cryopg-fav',JSON.stringify([...state.fav]));localStorage.setItem('cryopg-lang',state.lang)}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 async function load(){
-  const [catalog,strings,paths]=await Promise.all([fetch('data/catalog.json').then(r=>r.json()),fetch(`locales/${state.lang}.json`).then(r=>r.json()),fetch('data/learning-paths.json').then(r=>r.json())]);
-  state.paths=paths.paths;
+  const [catalog,strings,paths,glossary]=await Promise.all([fetch('data/catalog.json').then(r=>r.json()),fetch(`locales/${state.lang}.json`).then(r=>r.json()),fetch('data/learning-paths.json').then(r=>r.json()),fetch('data/glossary.json').then(r=>r.json())]);
+  state.paths=paths.paths;state.glossary=glossary.terms;
   state.items=catalog.items;state.strings=strings;renderChrome();render();
 }
 function renderChrome(){
   document.documentElement.lang=state.lang;$('tagline').textContent=state.strings.tagline;$('search').placeholder=state.strings.search;
-  $('lang').textContent=state.lang==='de'?'EN':'DE';$('progress-label').textContent=state.strings.progress;$('empty').textContent=state.strings.empty;
+  $('export').textContent=state.strings.export;$('import-label').textContent=state.strings.import;$('reset').textContent=state.strings.reset;$('lang').textContent=state.lang==='de'?'EN':'DE';$('progress-label').textContent=state.strings.progress;$('empty').textContent=state.strings.empty;
   $('type').innerHTML=`<option value="">${state.strings.all}</option>`+types.map(t=>`<option value="${t}">${state.strings[t]}</option>`).join('');
 }
 function filtered(){const q=$('search').value.toLowerCase(),type=$('type').value,level=$('level').value;
@@ -21,8 +21,12 @@ function renderPaths(){
     return `<article class="path"><h2>${esc(path.title[state.lang])}</h2><p>${done}/${path.items.length} ${state.strings.completed}</p></article>`;
   }).join('');
 }
+function renderGlossary(){
+  $('glossary').innerHTML=`<h2>${state.strings.glossary}</h2>`+state.glossary.map(term=>
+    `<article class="term"><strong>${esc(term.term)}</strong><p>${esc(term[state.lang])}</p></article>`).join('');
+}
 function render(){
-  renderPaths();
+  renderPaths();renderGlossary();
   const items=filtered();$('empty').hidden=items.length>0;
   $('grid').innerHTML=items.map(i=>`<button class="card" type="button" data-id="${i.id}">
     <span class="badge">${state.strings[i.type]}</span><h2>${esc(i.title[state.lang])}</h2>
@@ -32,6 +36,7 @@ function render(){
   const pct=state.items.length?Math.round(state.done.size/state.items.length*100):0;
   $('progress-text').textContent=`${state.done.size}/${state.items.length} ${state.strings.completed} (${pct}%)`;
   $('progress-bar').style.width=pct+'%';
+  $('stats').textContent=`${state.strings.stats}: ${state.fav.size} ★ · ${state.done.size}/${state.items.length}`;
 }
 function listSection(title,items,ordered=false){
   const tag=ordered?'ol':'ul';
@@ -72,3 +77,17 @@ $('lang').onclick=async()=>{state.lang=state.lang==='de'?'en':'de';save();await 
 $('theme').onclick=()=>document.body.classList.toggle('light');
 if('serviceWorker' in navigator)navigator.serviceWorker.register('service-worker.js').catch(()=>{});
 load().catch(()=>{$('empty').hidden=false;$('empty').textContent='Content could not be loaded. Serve this folder over HTTP.'});
+
+$('export').onclick=()=>{
+  const blob=new Blob([JSON.stringify({version:1,lang:state.lang,done:[...state.done],fav:[...state.fav]},null,2)],{type:'application/json'});
+  const link=document.createElement('a');link.href=URL.createObjectURL(blob);link.download='cryopg-learn-progress.json';link.click();URL.revokeObjectURL(link.href);
+};
+$('import').onchange=async event=>{
+  const file=event.target.files[0];if(!file)return;
+  const data=JSON.parse(await file.text());const known=new Set(state.items.map(i=>i.id));
+  state.done=new Set((data.done||[]).filter(id=>known.has(id)));
+  state.fav=new Set((data.fav||[]).filter(id=>known.has(id)));
+  if(['de','en'].includes(data.lang))state.lang=data.lang;
+  save();await load();
+};
+$('reset').onclick=()=>{state.done.clear();state.fav.clear();save();render();};

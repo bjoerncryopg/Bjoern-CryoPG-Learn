@@ -30,8 +30,15 @@
   </section>
 </header>
 <main>
+  <section class="tools" aria-label="Progress tools">
+    <button id="export" type="button"></button>
+    <label class="import-label"><span id="import-label"></span><input id="import" type="file" accept="application/json" hidden></label>
+    <button id="reset" type="button"></button>
+    <span id="stats" class="meta"></span>
+  </section>
   <section id="paths" class="paths" aria-label="Learning paths"></section>
   <section id="grid" class="grid" aria-live="polite"></section>
+  <section id="glossary" class="glossary" aria-label="Glossary"></section>
   <p id="empty" class="empty" hidden></p>
 </main>
 <dialog id="detail"></dialog>
