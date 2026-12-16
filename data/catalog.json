@@ -1,0 +1,1401 @@
+{
+  "schema_version": 1,
+  "project": "Bjoern CryoPG Learn",
+  "languages": [
+    "de",
+    "en"
+  ],
+  "license": "MIT",
+  "items": [
+    {
+      "id": "lesson.muse-start",
+      "type": "lesson",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "learning"
+      ],
+      "title": {
+        "de": "Start mit Muse",
+        "en": "Getting started with Muse"
+      },
+      "summary": {
+        "de": "Oberfläche, Chats, Dateien, Apps und sichere Freigaben verstehen.",
+        "en": "Understand the interface, chats, files, apps and safe approvals."
+      },
+      "body": {
+        "de": "Oberfläche, Chats, Dateien, Apps und sichere Freigaben verstehen.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Understand the interface, chats, files, apps and safe approvals.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "lesson.prompting",
+      "type": "lesson",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "learning"
+      ],
+      "title": {
+        "de": "Prompting mit Output-Contract",
+        "en": "Prompting with an output contract"
+      },
+      "summary": {
+        "de": "Ziel, Kontext, Constraints, Vorgehen und Abnahme klar formulieren.",
+        "en": "State goal, context, constraints, procedure and acceptance clearly."
+      },
+      "body": {
+        "de": "Ziel, Kontext, Constraints, Vorgehen und Abnahme klar formulieren.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "State goal, context, constraints, procedure and acceptance clearly.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "lesson.agentic-workflows",
+      "type": "lesson",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "learning"
+      ],
+      "title": {
+        "de": "Agentic Workflows",
+        "en": "Agentic workflows"
+      },
+      "summary": {
+        "de": "Missionen in Stages, Agenten, Gates und Handoffs zerlegen.",
+        "en": "Break missions into stages, agents, gates and handoffs."
+      },
+      "body": {
+        "de": "Missionen in Stages, Agenten, Gates und Handoffs zerlegen.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Break missions into stages, agents, gates and handoffs.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "lesson.ai-routines",
+      "type": "lesson",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "learning"
+      ],
+      "title": {
+        "de": "AI Routines",
+        "en": "AI routines"
+      },
+      "summary": {
+        "de": "Tägliche und wöchentliche Routinen mit Review und Evidence aufbauen.",
+        "en": "Build daily and weekly routines with review and evidence."
+      },
+      "body": {
+        "de": "Tägliche und wöchentliche Routinen mit Review und Evidence aufbauen.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Build daily and weekly routines with review and evidence.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "lesson.skills",
+      "type": "lesson",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "learning"
+      ],
+      "title": {
+        "de": "Skills bauen",
+        "en": "Building skills"
+      },
+      "summary": {
+        "de": "Wiederverwendbare Fähigkeiten mit Inputs, Outputs und Tests definieren.",
+        "en": "Define reusable skills with inputs, outputs and tests."
+      },
+      "body": {
+        "de": "Wiederverwendbare Fähigkeiten mit Inputs, Outputs und Tests definieren.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Define reusable skills with inputs, outputs and tests.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "lesson.profiles-teams",
+      "type": "lesson",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "learning"
+      ],
+      "title": {
+        "de": "Profiles & Teams",
+        "en": "Profiles & teams"
+      },
+      "summary": {
+        "de": "Spezialisten-Perspektiven auswählen und Handoffs sauber führen.",
+        "en": "Choose specialist perspectives and run clean handoffs."
+      },
+      "body": {
+        "de": "Spezialisten-Perspektiven auswählen und Handoffs sauber führen.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Choose specialist perspectives and run clean handoffs.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "lesson.design-system",
+      "type": "lesson",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "learning"
+      ],
+      "title": {
+        "de": "Design System",
+        "en": "Design system"
+      },
+      "summary": {
+        "de": "Tokens, Komponenten, Themes und Accessibility konsistent nutzen.",
+        "en": "Use tokens, components, themes and accessibility consistently."
+      },
+      "body": {
+        "de": "Tokens, Komponenten, Themes und Accessibility konsistent nutzen.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Use tokens, components, themes and accessibility consistently.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "lesson.apps-github",
+      "type": "lesson",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "learning"
+      ],
+      "title": {
+        "de": "Apps & GitHub",
+        "en": "Apps & GitHub"
+      },
+      "summary": {
+        "de": "Muse Apps und PWAs bauen, testen, pushen und dokumentieren.",
+        "en": "Build, test, push and document Muse apps and PWAs."
+      },
+      "body": {
+        "de": "Muse Apps und PWAs bauen, testen, pushen und dokumentieren.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Build, test, push and document Muse apps and PWAs.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "lesson.open-source",
+      "type": "lesson",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "learning"
+      ],
+      "title": {
+        "de": "Open Source",
+        "en": "Open source"
+      },
+      "summary": {
+        "de": "Lizenz, Contributing, Issues, Pull Requests und Security verstehen.",
+        "en": "Understand licensing, contributing, issues, pull requests and security."
+      },
+      "body": {
+        "de": "Lizenz, Contributing, Issues, Pull Requests und Security verstehen.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Understand licensing, contributing, issues, pull requests and security.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "workflow.mission",
+      "type": "workflow",
+      "level": "intermediate",
+      "minutes": 15,
+      "status": "AUTHORED",
+      "tags": [
+        "workflow",
+        "orchestration"
+      ],
+      "title": {
+        "de": "Mission Control",
+        "en": "Mission Control"
+      },
+      "summary": {
+        "de": "Ziel in einen evidenzgebundenen, ausführbaren Missionsplan verwandeln",
+        "en": "Ziel in einen evidenzgebundenen, ausführbaren Missionsplan verwandeln"
+      },
+      "body": {
+        "de": "Ziel in einen evidenzgebundenen, ausführbaren Missionsplan verwandeln\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Ziel in einen evidenzgebundenen, ausführbaren Missionsplan verwandeln\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "workflow.research",
+      "type": "workflow",
+      "level": "intermediate",
+      "minutes": 15,
+      "status": "AUTHORED",
+      "tags": [
+        "workflow",
+        "research"
+      ],
+      "title": {
+        "de": "Research & Evidence",
+        "en": "Research & Evidence"
+      },
+      "summary": {
+        "de": "Frage mit geprüften Quellen und klarer Unsicherheit beantworten",
+        "en": "Frage mit geprüften Quellen und klarer Unsicherheit beantworten"
+      },
+      "body": {
+        "de": "Frage mit geprüften Quellen und klarer Unsicherheit beantworten\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Frage mit geprüften Quellen und klarer Unsicherheit beantworten\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "workflow.engineering",
+      "type": "workflow",
+      "level": "intermediate",
+      "minutes": 15,
+      "status": "AUTHORED",
+      "tags": [
+        "workflow",
+        "engineering"
+      ],
+      "title": {
+        "de": "Engineering Delivery",
+        "en": "Engineering Delivery"
+      },
+      "summary": {
+        "de": "Änderung sicher entwerfen, implementieren, testen und übergeben",
+        "en": "Änderung sicher entwerfen, implementieren, testen und übergeben"
+      },
+      "body": {
+        "de": "Änderung sicher entwerfen, implementieren, testen und übergeben\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Änderung sicher entwerfen, implementieren, testen und übergeben\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "workflow.bugfix",
+      "type": "workflow",
+      "level": "intermediate",
+      "minutes": 15,
+      "status": "AUTHORED",
+      "tags": [
+        "workflow",
+        "engineering"
+      ],
+      "title": {
+        "de": "Bugfix & Incident",
+        "en": "Bugfix & Incident"
+      },
+      "summary": {
+        "de": "Ursache beweisen, minimal fixen und Regression verhindern",
+        "en": "Ursache beweisen, minimal fixen und Regression verhindern"
+      },
+      "body": {
+        "de": "Ursache beweisen, minimal fixen und Regression verhindern\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Ursache beweisen, minimal fixen und Regression verhindern\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "workflow.code-review",
+      "type": "workflow",
+      "level": "intermediate",
+      "minutes": 15,
+      "status": "AUTHORED",
+      "tags": [
+        "workflow",
+        "quality"
+      ],
+      "title": {
+        "de": "Code Review",
+        "en": "Code Review"
+      },
+      "summary": {
+        "de": "Änderung auf Korrektheit, Sicherheit, Tests und Wartbarkeit prüfen",
+        "en": "Änderung auf Korrektheit, Sicherheit, Tests und Wartbarkeit prüfen"
+      },
+      "body": {
+        "de": "Änderung auf Korrektheit, Sicherheit, Tests und Wartbarkeit prüfen\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Änderung auf Korrektheit, Sicherheit, Tests und Wartbarkeit prüfen\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "workflow.documentation",
+      "type": "workflow",
+      "level": "intermediate",
+      "minutes": 15,
+      "status": "AUTHORED",
+      "tags": [
+        "workflow",
+        "docs"
+      ],
+      "title": {
+        "de": "Documentation Forge",
+        "en": "Documentation Forge"
+      },
+      "summary": {
+        "de": "Verständliche, aktuelle und navigierbare Dokumentation erstellen",
+        "en": "Verständliche, aktuelle und navigierbare Dokumentation erstellen"
+      },
+      "body": {
+        "de": "Verständliche, aktuelle und navigierbare Dokumentation erstellen\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Verständliche, aktuelle und navigierbare Dokumentation erstellen\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "workflow.design",
+      "type": "workflow",
+      "level": "intermediate",
+      "minutes": 15,
+      "status": "AUTHORED",
+      "tags": [
+        "workflow",
+        "design"
+      ],
+      "title": {
+        "de": "Design & UX",
+        "en": "Design & UX"
+      },
+      "summary": {
+        "de": "Bedienbare, schöne und zugängliche Oberfläche entwerfen und prüfen",
+        "en": "Bedienbare, schöne und zugängliche Oberfläche entwerfen und prüfen"
+      },
+      "body": {
+        "de": "Bedienbare, schöne und zugängliche Oberfläche entwerfen und prüfen\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Bedienbare, schöne und zugängliche Oberfläche entwerfen und prüfen\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "workflow.security",
+      "type": "workflow",
+      "level": "intermediate",
+      "minutes": 15,
+      "status": "AUTHORED",
+      "tags": [
+        "workflow",
+        "security"
+      ],
+      "title": {
+        "de": "Security Review",
+        "en": "Security Review"
+      },
+      "summary": {
+        "de": "Risiken finden, Grenzen setzen und sichere Freigaben definieren",
+        "en": "Risiken finden, Grenzen setzen und sichere Freigaben definieren"
+      },
+      "body": {
+        "de": "Risiken finden, Grenzen setzen und sichere Freigaben definieren\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Risiken finden, Grenzen setzen und sichere Freigaben definieren\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "workflow.release",
+      "type": "workflow",
+      "level": "intermediate",
+      "minutes": 15,
+      "status": "AUTHORED",
+      "tags": [
+        "workflow",
+        "release"
+      ],
+      "title": {
+        "de": "Release Gate",
+        "en": "Release Gate"
+      },
+      "summary": {
+        "de": "Release nur mit vollständiger Evidenz und Rollback freigeben",
+        "en": "Release nur mit vollständiger Evidenz und Rollback freigeben"
+      },
+      "body": {
+        "de": "Release nur mit vollständiger Evidenz und Rollback freigeben\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Release nur mit vollständiger Evidenz und Rollback freigeben\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "workflow.data",
+      "type": "workflow",
+      "level": "intermediate",
+      "minutes": 15,
+      "status": "AUTHORED",
+      "tags": [
+        "workflow",
+        "data"
+      ],
+      "title": {
+        "de": "Data & Analytics",
+        "en": "Data & Analytics"
+      },
+      "summary": {
+        "de": "Daten korrekt auswerten und Entscheidungen verständlich machen",
+        "en": "Daten korrekt auswerten und Entscheidungen verständlich machen"
+      },
+      "body": {
+        "de": "Daten korrekt auswerten und Entscheidungen verständlich machen\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Daten korrekt auswerten und Entscheidungen verständlich machen\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "workflow.content",
+      "type": "workflow",
+      "level": "intermediate",
+      "minutes": 15,
+      "status": "AUTHORED",
+      "tags": [
+        "workflow",
+        "content"
+      ],
+      "title": {
+        "de": "Content & Social",
+        "en": "Content & Social"
+      },
+      "summary": {
+        "de": "Zielgruppengerechten Content mit klarer Botschaft erstellen",
+        "en": "Zielgruppengerechten Content mit klarer Botschaft erstellen"
+      },
+      "body": {
+        "de": "Zielgruppengerechten Content mit klarer Botschaft erstellen\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Zielgruppengerechten Content mit klarer Botschaft erstellen\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "workflow.support",
+      "type": "workflow",
+      "level": "intermediate",
+      "minutes": 15,
+      "status": "AUTHORED",
+      "tags": [
+        "workflow",
+        "operations"
+      ],
+      "title": {
+        "de": "Support & Handover",
+        "en": "Support & Handover"
+      },
+      "summary": {
+        "de": "Problem lösen, Wissen sichern und sauber übergeben",
+        "en": "Problem lösen, Wissen sichern und sauber übergeben"
+      },
+      "body": {
+        "de": "Problem lösen, Wissen sichern und sauber übergeben\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Problem lösen, Wissen sichern und sauber übergeben\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "routine.daily-focus",
+      "type": "routine",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "routine"
+      ],
+      "title": {
+        "de": "Daily Focus",
+        "en": "Daily Focus"
+      },
+      "summary": {
+        "de": "Tagesfokus, Top-3 und Review.",
+        "en": "Tagesfokus, Top-3 und Review."
+      },
+      "body": {
+        "de": "Tagesfokus, Top-3 und Review.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Tagesfokus, Top-3 und Review.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "routine.weekly-review",
+      "type": "routine",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "routine"
+      ],
+      "title": {
+        "de": "Weekly Review",
+        "en": "Weekly Review"
+      },
+      "summary": {
+        "de": "Fortschritt, Backlog und nächste Woche planen.",
+        "en": "Fortschritt, Backlog und nächste Woche planen."
+      },
+      "body": {
+        "de": "Fortschritt, Backlog und nächste Woche planen.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Fortschritt, Backlog und nächste Woche planen.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "routine.learning-session",
+      "type": "routine",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "routine"
+      ],
+      "title": {
+        "de": "Learning Session",
+        "en": "Learning Session"
+      },
+      "summary": {
+        "de": "Lesen, üben, bauen, erklären, wiederholen.",
+        "en": "Lesen, üben, bauen, erklären, wiederholen."
+      },
+      "body": {
+        "de": "Lesen, üben, bauen, erklären, wiederholen.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Lesen, üben, bauen, erklären, wiederholen.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "routine.project-kickoff",
+      "type": "routine",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "routine"
+      ],
+      "title": {
+        "de": "Project Kickoff",
+        "en": "Project Kickoff"
+      },
+      "summary": {
+        "de": "Ziel, Scope, Risiken und erster Schritt.",
+        "en": "Ziel, Scope, Risiken und erster Schritt."
+      },
+      "body": {
+        "de": "Ziel, Scope, Risiken und erster Schritt.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Ziel, Scope, Risiken und erster Schritt.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "routine.build-verify",
+      "type": "routine",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "routine"
+      ],
+      "title": {
+        "de": "Build & Verify",
+        "en": "Build & Verify"
+      },
+      "summary": {
+        "de": "Klein bauen, testen, Evidenz sichern.",
+        "en": "Klein bauen, testen, Evidenz sichern."
+      },
+      "body": {
+        "de": "Klein bauen, testen, Evidenz sichern.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Klein bauen, testen, Evidenz sichern.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "routine.content-routine",
+      "type": "routine",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "routine"
+      ],
+      "title": {
+        "de": "Content Routine",
+        "en": "Content Routine"
+      },
+      "summary": {
+        "de": "Idee, Entwurf, Review, Veröffentlichung.",
+        "en": "Idee, Entwurf, Review, Veröffentlichung."
+      },
+      "body": {
+        "de": "Idee, Entwurf, Review, Veröffentlichung.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Idee, Entwurf, Review, Veröffentlichung.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "routine.inbox-triage",
+      "type": "routine",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "routine"
+      ],
+      "title": {
+        "de": "Inbox Triage",
+        "en": "Inbox Triage"
+      },
+      "summary": {
+        "de": "Nachrichten priorisieren und nächste Aktionen klären.",
+        "en": "Nachrichten priorisieren und nächste Aktionen klären."
+      },
+      "body": {
+        "de": "Nachrichten priorisieren und nächste Aktionen klären.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Nachrichten priorisieren und nächste Aktionen klären.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "routine.retrospective",
+      "type": "routine",
+      "level": "beginner",
+      "minutes": 10,
+      "status": "AUTHORED",
+      "tags": [
+        "routine"
+      ],
+      "title": {
+        "de": "Retrospective",
+        "en": "Retrospective"
+      },
+      "summary": {
+        "de": "Was lief, was lernen wir, was ändern wir?",
+        "en": "Was lief, was lernen wir, was ändern wir?"
+      },
+      "body": {
+        "de": "Was lief, was lernen wir, was ändern wir?\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Was lief, was lernen wir, was ändern wir?\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "skill.mission-planning",
+      "type": "skill",
+      "level": "intermediate",
+      "minutes": 12,
+      "status": "AUTHORED",
+      "tags": [
+        "skill"
+      ],
+      "title": {
+        "de": "Mission Planning",
+        "en": "Mission Planning"
+      },
+      "summary": {
+        "de": "Wiederverwendbare Fähigkeit: Mission Planning mit Inputs, Outputs, Gates und Tests.",
+        "en": "Reusable skill: Mission Planning with inputs, outputs, gates and tests."
+      },
+      "body": {
+        "de": "Wiederverwendbare Fähigkeit: Mission Planning mit Inputs, Outputs, Gates und Tests.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Reusable skill: Mission Planning with inputs, outputs, gates and tests.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "skill.research",
+      "type": "skill",
+      "level": "intermediate",
+      "minutes": 12,
+      "status": "AUTHORED",
+      "tags": [
+        "skill"
+      ],
+      "title": {
+        "de": "Research",
+        "en": "Research"
+      },
+      "summary": {
+        "de": "Wiederverwendbare Fähigkeit: Research mit Inputs, Outputs, Gates und Tests.",
+        "en": "Reusable skill: Research with inputs, outputs, gates and tests."
+      },
+      "body": {
+        "de": "Wiederverwendbare Fähigkeit: Research mit Inputs, Outputs, Gates und Tests.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Reusable skill: Research with inputs, outputs, gates and tests.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "skill.code-review",
+      "type": "skill",
+      "level": "intermediate",
+      "minutes": 12,
+      "status": "AUTHORED",
+      "tags": [
+        "skill"
+      ],
+      "title": {
+        "de": "Code Review",
+        "en": "Code Review"
+      },
+      "summary": {
+        "de": "Wiederverwendbare Fähigkeit: Code Review mit Inputs, Outputs, Gates und Tests.",
+        "en": "Reusable skill: Code Review with inputs, outputs, gates and tests."
+      },
+      "body": {
+        "de": "Wiederverwendbare Fähigkeit: Code Review mit Inputs, Outputs, Gates und Tests.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Reusable skill: Code Review with inputs, outputs, gates and tests.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "skill.documentation",
+      "type": "skill",
+      "level": "intermediate",
+      "minutes": 12,
+      "status": "AUTHORED",
+      "tags": [
+        "skill"
+      ],
+      "title": {
+        "de": "Documentation",
+        "en": "Documentation"
+      },
+      "summary": {
+        "de": "Wiederverwendbare Fähigkeit: Documentation mit Inputs, Outputs, Gates und Tests.",
+        "en": "Reusable skill: Documentation with inputs, outputs, gates and tests."
+      },
+      "body": {
+        "de": "Wiederverwendbare Fähigkeit: Documentation mit Inputs, Outputs, Gates und Tests.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Reusable skill: Documentation with inputs, outputs, gates and tests.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "skill.ui-design",
+      "type": "skill",
+      "level": "intermediate",
+      "minutes": 12,
+      "status": "AUTHORED",
+      "tags": [
+        "skill"
+      ],
+      "title": {
+        "de": "UI Design",
+        "en": "UI Design"
+      },
+      "summary": {
+        "de": "Wiederverwendbare Fähigkeit: UI Design mit Inputs, Outputs, Gates und Tests.",
+        "en": "Reusable skill: UI Design with inputs, outputs, gates and tests."
+      },
+      "body": {
+        "de": "Wiederverwendbare Fähigkeit: UI Design mit Inputs, Outputs, Gates und Tests.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Reusable skill: UI Design with inputs, outputs, gates and tests.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "skill.security-review",
+      "type": "skill",
+      "level": "intermediate",
+      "minutes": 12,
+      "status": "AUTHORED",
+      "tags": [
+        "skill"
+      ],
+      "title": {
+        "de": "Security Review",
+        "en": "Security Review"
+      },
+      "summary": {
+        "de": "Wiederverwendbare Fähigkeit: Security Review mit Inputs, Outputs, Gates und Tests.",
+        "en": "Reusable skill: Security Review with inputs, outputs, gates and tests."
+      },
+      "body": {
+        "de": "Wiederverwendbare Fähigkeit: Security Review mit Inputs, Outputs, Gates und Tests.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Reusable skill: Security Review with inputs, outputs, gates and tests.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "skill.testing",
+      "type": "skill",
+      "level": "intermediate",
+      "minutes": 12,
+      "status": "AUTHORED",
+      "tags": [
+        "skill"
+      ],
+      "title": {
+        "de": "Testing",
+        "en": "Testing"
+      },
+      "summary": {
+        "de": "Wiederverwendbare Fähigkeit: Testing mit Inputs, Outputs, Gates und Tests.",
+        "en": "Reusable skill: Testing with inputs, outputs, gates and tests."
+      },
+      "body": {
+        "de": "Wiederverwendbare Fähigkeit: Testing mit Inputs, Outputs, Gates und Tests.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Reusable skill: Testing with inputs, outputs, gates and tests.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "skill.data-analysis",
+      "type": "skill",
+      "level": "intermediate",
+      "minutes": 12,
+      "status": "AUTHORED",
+      "tags": [
+        "skill"
+      ],
+      "title": {
+        "de": "Data Analysis",
+        "en": "Data Analysis"
+      },
+      "summary": {
+        "de": "Wiederverwendbare Fähigkeit: Data Analysis mit Inputs, Outputs, Gates und Tests.",
+        "en": "Reusable skill: Data Analysis with inputs, outputs, gates and tests."
+      },
+      "body": {
+        "de": "Wiederverwendbare Fähigkeit: Data Analysis mit Inputs, Outputs, Gates und Tests.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Reusable skill: Data Analysis with inputs, outputs, gates and tests.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "skill.prompt-optimization",
+      "type": "skill",
+      "level": "intermediate",
+      "minutes": 12,
+      "status": "AUTHORED",
+      "tags": [
+        "skill"
+      ],
+      "title": {
+        "de": "Prompt Optimization",
+        "en": "Prompt Optimization"
+      },
+      "summary": {
+        "de": "Wiederverwendbare Fähigkeit: Prompt Optimization mit Inputs, Outputs, Gates und Tests.",
+        "en": "Reusable skill: Prompt Optimization with inputs, outputs, gates and tests."
+      },
+      "body": {
+        "de": "Wiederverwendbare Fähigkeit: Prompt Optimization mit Inputs, Outputs, Gates und Tests.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Reusable skill: Prompt Optimization with inputs, outputs, gates and tests.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "skill.translation",
+      "type": "skill",
+      "level": "intermediate",
+      "minutes": 12,
+      "status": "AUTHORED",
+      "tags": [
+        "skill"
+      ],
+      "title": {
+        "de": "Translation",
+        "en": "Translation"
+      },
+      "summary": {
+        "de": "Wiederverwendbare Fähigkeit: Translation mit Inputs, Outputs, Gates und Tests.",
+        "en": "Reusable skill: Translation with inputs, outputs, gates and tests."
+      },
+      "body": {
+        "de": "Wiederverwendbare Fähigkeit: Translation mit Inputs, Outputs, Gates und Tests.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Reusable skill: Translation with inputs, outputs, gates and tests.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "skill.release",
+      "type": "skill",
+      "level": "intermediate",
+      "minutes": 12,
+      "status": "AUTHORED",
+      "tags": [
+        "skill"
+      ],
+      "title": {
+        "de": "Release",
+        "en": "Release"
+      },
+      "summary": {
+        "de": "Wiederverwendbare Fähigkeit: Release mit Inputs, Outputs, Gates und Tests.",
+        "en": "Reusable skill: Release with inputs, outputs, gates and tests."
+      },
+      "body": {
+        "de": "Wiederverwendbare Fähigkeit: Release mit Inputs, Outputs, Gates und Tests.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Reusable skill: Release with inputs, outputs, gates and tests.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "skill.support",
+      "type": "skill",
+      "level": "intermediate",
+      "minutes": 12,
+      "status": "AUTHORED",
+      "tags": [
+        "skill"
+      ],
+      "title": {
+        "de": "Support",
+        "en": "Support"
+      },
+      "summary": {
+        "de": "Wiederverwendbare Fähigkeit: Support mit Inputs, Outputs, Gates und Tests.",
+        "en": "Reusable skill: Support with inputs, outputs, gates and tests."
+      },
+      "body": {
+        "de": "Wiederverwendbare Fähigkeit: Support mit Inputs, Outputs, Gates und Tests.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Reusable skill: Support with inputs, outputs, gates and tests.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "profile.astra",
+      "type": "profile",
+      "level": "beginner",
+      "minutes": 8,
+      "status": "AUTHORED",
+      "tags": [
+        "profile"
+      ],
+      "title": {
+        "de": "ASTRA",
+        "en": "ASTRA"
+      },
+      "summary": {
+        "de": "Spezialisten-Profil: Master Orchestrator. Mission, Gates und Handoffs klar definiert.",
+        "en": "Specialist profile: Master Orchestrator. Mission, gates and handoffs clearly defined."
+      },
+      "body": {
+        "de": "Spezialisten-Profil: Master Orchestrator. Mission, Gates und Handoffs klar definiert.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Specialist profile: Master Orchestrator. Mission, gates and handoffs clearly defined.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "profile.atlas",
+      "type": "profile",
+      "level": "beginner",
+      "minutes": 8,
+      "status": "AUTHORED",
+      "tags": [
+        "profile"
+      ],
+      "title": {
+        "de": "ATLAS",
+        "en": "ATLAS"
+      },
+      "summary": {
+        "de": "Spezialisten-Profil: Concepts & Prioritization. Mission, Gates und Handoffs klar definiert.",
+        "en": "Specialist profile: Concepts & Prioritization. Mission, gates and handoffs clearly defined."
+      },
+      "body": {
+        "de": "Spezialisten-Profil: Concepts & Prioritization. Mission, Gates und Handoffs klar definiert.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Specialist profile: Concepts & Prioritization. Mission, gates and handoffs clearly defined.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "profile.builder",
+      "type": "profile",
+      "level": "beginner",
+      "minutes": 8,
+      "status": "AUTHORED",
+      "tags": [
+        "profile"
+      ],
+      "title": {
+        "de": "BUILDER",
+        "en": "BUILDER"
+      },
+      "summary": {
+        "de": "Spezialisten-Profil: Engineering Delivery. Mission, Gates und Handoffs klar definiert.",
+        "en": "Specialist profile: Engineering Delivery. Mission, gates and handoffs clearly defined."
+      },
+      "body": {
+        "de": "Spezialisten-Profil: Engineering Delivery. Mission, Gates und Handoffs klar definiert.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Specialist profile: Engineering Delivery. Mission, gates and handoffs clearly defined.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "profile.probe",
+      "type": "profile",
+      "level": "beginner",
+      "minutes": 8,
+      "status": "AUTHORED",
+      "tags": [
+        "profile"
+      ],
+      "title": {
+        "de": "PROBE",
+        "en": "PROBE"
+      },
+      "summary": {
+        "de": "Spezialisten-Profil: Testing & Evidence. Mission, Gates und Handoffs klar definiert.",
+        "en": "Specialist profile: Testing & Evidence. Mission, gates and handoffs clearly defined."
+      },
+      "body": {
+        "de": "Spezialisten-Profil: Testing & Evidence. Mission, Gates und Handoffs klar definiert.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Specialist profile: Testing & Evidence. Mission, gates and handoffs clearly defined.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "profile.veritas",
+      "type": "profile",
+      "level": "beginner",
+      "minutes": 8,
+      "status": "AUTHORED",
+      "tags": [
+        "profile"
+      ],
+      "title": {
+        "de": "VERITAS",
+        "en": "VERITAS"
+      },
+      "summary": {
+        "de": "Spezialisten-Profil: Verification. Mission, Gates und Handoffs klar definiert.",
+        "en": "Specialist profile: Verification. Mission, gates and handoffs clearly defined."
+      },
+      "body": {
+        "de": "Spezialisten-Profil: Verification. Mission, Gates und Handoffs klar definiert.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Specialist profile: Verification. Mission, gates and handoffs clearly defined.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "profile.sentinel",
+      "type": "profile",
+      "level": "beginner",
+      "minutes": 8,
+      "status": "AUTHORED",
+      "tags": [
+        "profile"
+      ],
+      "title": {
+        "de": "SENTINEL",
+        "en": "SENTINEL"
+      },
+      "summary": {
+        "de": "Spezialisten-Profil: Security. Mission, Gates und Handoffs klar definiert.",
+        "en": "Specialist profile: Security. Mission, gates and handoffs clearly defined."
+      },
+      "body": {
+        "de": "Spezialisten-Profil: Security. Mission, Gates und Handoffs klar definiert.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Specialist profile: Security. Mission, gates and handoffs clearly defined.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "profile.pixel",
+      "type": "profile",
+      "level": "beginner",
+      "minutes": 8,
+      "status": "AUTHORED",
+      "tags": [
+        "profile"
+      ],
+      "title": {
+        "de": "PIXEL",
+        "en": "PIXEL"
+      },
+      "summary": {
+        "de": "Spezialisten-Profil: Design. Mission, Gates und Handoffs klar definiert.",
+        "en": "Specialist profile: Design. Mission, gates and handoffs clearly defined."
+      },
+      "body": {
+        "de": "Spezialisten-Profil: Design. Mission, Gates und Handoffs klar definiert.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Specialist profile: Design. Mission, gates and handoffs clearly defined.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "profile.ux",
+      "type": "profile",
+      "level": "beginner",
+      "minutes": 8,
+      "status": "AUTHORED",
+      "tags": [
+        "profile"
+      ],
+      "title": {
+        "de": "UX",
+        "en": "UX"
+      },
+      "summary": {
+        "de": "Spezialisten-Profil: Usability. Mission, Gates und Handoffs klar definiert.",
+        "en": "Specialist profile: Usability. Mission, gates and handoffs clearly defined."
+      },
+      "body": {
+        "de": "Spezialisten-Profil: Usability. Mission, Gates und Handoffs klar definiert.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Specialist profile: Usability. Mission, gates and handoffs clearly defined.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "profile.docforge",
+      "type": "profile",
+      "level": "beginner",
+      "minutes": 8,
+      "status": "AUTHORED",
+      "tags": [
+        "profile"
+      ],
+      "title": {
+        "de": "DOCFORGE",
+        "en": "DOCFORGE"
+      },
+      "summary": {
+        "de": "Spezialisten-Profil: Documentation. Mission, Gates und Handoffs klar definiert.",
+        "en": "Specialist profile: Documentation. Mission, gates and handoffs clearly defined."
+      },
+      "body": {
+        "de": "Spezialisten-Profil: Documentation. Mission, Gates und Handoffs klar definiert.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Specialist profile: Documentation. Mission, gates and handoffs clearly defined.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "profile.curator",
+      "type": "profile",
+      "level": "beginner",
+      "minutes": 8,
+      "status": "AUTHORED",
+      "tags": [
+        "profile"
+      ],
+      "title": {
+        "de": "CURATOR",
+        "en": "CURATOR"
+      },
+      "summary": {
+        "de": "Spezialisten-Profil: Knowledge. Mission, Gates und Handoffs klar definiert.",
+        "en": "Specialist profile: Knowledge. Mission, gates and handoffs clearly defined."
+      },
+      "body": {
+        "de": "Spezialisten-Profil: Knowledge. Mission, Gates und Handoffs klar definiert.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Specialist profile: Knowledge. Mission, gates and handoffs clearly defined.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "profile.chronos",
+      "type": "profile",
+      "level": "beginner",
+      "minutes": 8,
+      "status": "AUTHORED",
+      "tags": [
+        "profile"
+      ],
+      "title": {
+        "de": "CHRONOS",
+        "en": "CHRONOS"
+      },
+      "summary": {
+        "de": "Spezialisten-Profil: Routines & Time. Mission, Gates und Handoffs klar definiert.",
+        "en": "Specialist profile: Routines & Time. Mission, gates and handoffs clearly defined."
+      },
+      "body": {
+        "de": "Spezialisten-Profil: Routines & Time. Mission, Gates und Handoffs klar definiert.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Specialist profile: Routines & Time. Mission, gates and handoffs clearly defined.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    },
+    {
+      "id": "profile.support",
+      "type": "profile",
+      "level": "beginner",
+      "minutes": 8,
+      "status": "AUTHORED",
+      "tags": [
+        "profile"
+      ],
+      "title": {
+        "de": "SUPPORT",
+        "en": "SUPPORT"
+      },
+      "summary": {
+        "de": "Spezialisten-Profil: Support & Handover. Mission, Gates und Handoffs klar definiert.",
+        "en": "Specialist profile: Support & Handover. Mission, gates and handoffs clearly defined."
+      },
+      "body": {
+        "de": "Spezialisten-Profil: Support & Handover. Mission, Gates und Handoffs klar definiert.\n\nÜbung: Wende das Gelernte an einem eigenen kleinen Beispiel an und notiere Ziel, Ergebnis und Evidenz.",
+        "en": "Specialist profile: Support & Handover. Mission, gates and handoffs clearly defined.\n\nExercise: Apply this to a small example of your own and record goal, result and evidence."
+      },
+      "check": {
+        "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
+        "en": "Can you state the goal, next step and evidence in one sentence?"
+      }
+    }
+  ]
+}

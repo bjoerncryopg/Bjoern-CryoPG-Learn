@@ -33,8 +33,8 @@ def validate(plan: dict) -> list[str]:
             errors.append(f"{phase.get('id')}: invalid status")
         if not phase.get("gate"):
             errors.append(f"{phase.get('id')}: gate is required")
-    if "license" not in plan.get("to_confirm", []):
-        errors.append("license must remain [to confirm] until approved")
+    if plan.get("license") != "MIT":
+        errors.append("license must be MIT after Phase 1 approval")
     return errors
 
 

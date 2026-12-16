@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CryoPG Learn</title>
+<meta name="description" content="Open-source multilingual learning for Muse, agentic workflows, AI routines, skills, profiles and design.">
+<meta name="theme-color" content="#070b16">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">ASTRA · Open Source · MIT</div>
+  <h1>CryoPG <span>Learn</span></h1>
+  <p id="tagline" class="lead"></p>
+  <div class="toolbar">
+    <input id="search" type="search" aria-label="Search">
+    <select id="type" aria-label="Type"></select>
+    <select id="level" aria-label="Level">
+      <option value="">All levels</option><option>beginner</option><option>intermediate</option><option>advanced</option>
+    </select>
+    <button id="lang" type="button">EN</button>
+    <button id="theme" type="button" aria-label="Theme">◐</button>
+  </div>
+  <section class="progress" aria-label="Progress">
+    <div><strong id="progress-label"></strong> <span id="progress-text"></span></div>
+    <div class="bar"><span id="progress-bar"></span></div>
+  </section>
+</header>
+<main>
+  <section id="grid" class="grid" aria-live="polite"></section>
+  <p id="empty" class="empty" hidden></p>
+</main>
+<dialog id="detail"></dialog>
+<footer>
+  <a href="https://github.com/bjoerncryopg/Bjoern-CryoPG-Learn">GitHub</a> ·
+  <a href="docs/ASTRA-MISSION-PLAN.md">ASTRA Plan</a> ·
+  <a href="LICENSE">MIT License</a>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>

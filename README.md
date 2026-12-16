@@ -8,8 +8,9 @@ Dokumentation · Open-Source-App · Agentic Workflows · AI Routines · Skills �
 
 </div>
 
-> **Status:** ASTRA-Missionsplan erstellt. Die App-Implementierung folgt
-> phasenweise nach Freigabe der offenen Entscheidungen.
+> **Status:** Phase 1 Foundation implementiert: MIT-Lizenz, DE/EN,
+> Content Model, Design Tokens und Web/PWA-MVP mit 53 Inhalten.
+> Muse App ist als Ziel bestätigt und folgt als eigene Phase.
 
 ## Ziel
 
@@ -43,10 +44,11 @@ Maschinenlesbar: [`docs/plan.json`](docs/plan.json).
 - Repository: `bjoerncryopg/Bjoern-CryoPG-Learn`
 - Ausgangsrevision: `fba2f3b27adc28d52e42f3123e0d7e3c51ada8fe`
 - Ausgangsinhalt: nur `README.md` mit Titel
-- Lizenz: `[to confirm]` — Open Source ist Ziel, Lizenzwahl braucht Freigabe
+- Lizenz: MIT
+- Sprachen: DE/EN
+- Plattformen: Web/PWA und Muse App
 
 ## Nächster Schritt
 
-Offene Entscheidungen im Plan bestätigen, danach Phase 1
-(Foundation: Lizenz, Struktur, Design Tokens, Content Model, i18n)
-implementieren.
+Phase 2–4 vertiefen: Design System, Content Core und Catalogs.
+Danach Muse App erstellen und mit der PWA synchron halten.

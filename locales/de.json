@@ -1,0 +1,20 @@
+{
+  "app": "CryoPG Learn",
+  "tagline": "Lernen, bauen, verifizieren.",
+  "search": "Suche Inhalte, Skills, Workflows …",
+  "all": "Alle",
+  "lesson": "Lektionen",
+  "workflow": "Workflows",
+  "routine": "Routinen",
+  "skill": "Skills",
+  "profile": "Profile",
+  "progress": "Fortschritt",
+  "completed": "abgeschlossen",
+  "favorite": "Favorit",
+  "complete": "Als abgeschlossen markieren",
+  "reopen": "Wieder öffnen",
+  "minutes": "Min.",
+  "check": "Check",
+  "close": "Schließen",
+  "empty": "Keine Inhalte gefunden."
+}
