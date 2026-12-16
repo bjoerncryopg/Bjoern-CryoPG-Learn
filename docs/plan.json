@@ -39,21 +39,21 @@
       "id": "phase-2-design-system",
       "title": "Design System",
       "lead": "PIXEL",
-      "status": "PROPOSED",
+      "status": "AUTHORED",
       "gate": "Kontrast und Tastatur geprüft"
     },
     {
       "id": "phase-3-content-core",
       "title": "Content Core",
       "lead": "CURATOR",
-      "status": "PROPOSED",
+      "status": "AUTHORED",
       "gate": "Review und Quellen"
     },
     {
       "id": "phase-4-catalogs",
       "title": "Catalogs",
       "lead": "FORGE",
-      "status": "PROPOSED",
+      "status": "AUTHORED",
       "gate": "Schema-Tests grün"
     },
     {
@@ -110,6 +110,11 @@
       "claim": "Phase 1 Foundation und PWA-Shell",
       "status": "AUTHORED",
       "source": "Patch mit Validator und Tests"
+    },
+    {
+      "claim": "Phase 2-4 Design, Content und Catalogs vertieft",
+      "status": "AUTHORED",
+      "source": "Patch mit Komponentenregistry, Lernpfaden, Glossar, Quiz und Gates"
     }
   ],
   "license": "MIT",

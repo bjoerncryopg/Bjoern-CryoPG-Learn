@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "terms": [
+    {
+      "term": "ASTRA",
+      "de": "Master Orchestrator",
+      "en": "Master orchestrator"
+    },
+    {
+      "term": "Evidence",
+      "de": "Nachweis durch Test oder Quelle",
+      "en": "Evidence from a test or source"
+    },
+    {
+      "term": "Gate",
+      "de": "Prüfpunkt vor dem nächsten Schritt",
+      "en": "Checkpoint before the next step"
+    },
+    {
+      "term": "Handoff",
+      "de": "Übergabe mit Ziel, Stand und offenen Punkten",
+      "en": "Handover with goal, status and open points"
+    },
+    {
+      "term": "Routine",
+      "de": "Wiederkehrender Ablauf mit Review",
+      "en": "Recurring procedure with review"
+    },
+    {
+      "term": "Skill",
+      "de": "Wiederverwendbare Fähigkeit mit Vertrag",
+      "en": "Reusable capability with a contract"
+    },
+    {
+      "term": "Profile",
+      "de": "Spezialisten-Perspektive",
+      "en": "Specialist perspective"
+    },
+    {
+      "term": "Workflow",
+      "de": "Stages, Agenten und Gates für ein Ziel",
+      "en": "Stages, agents and gates for a goal"
+    },
+    {
+      "term": "PWA",
+      "de": "Installierbare Web-App",
+      "en": "Installable web app"
+    },
+    {
+      "term": "MIT",
+      "de": "Permissive Open-Source-Lizenz",
+      "en": "Permissive open-source license"
+    }
+  ]
+}

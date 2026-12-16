@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "paths": [
+    {
+      "id": "path.start",
+      "title": {
+        "de": "Start: Muse sicher nutzen",
+        "en": "Start: Use Muse safely"
+      },
+      "items": [
+        "lesson.muse-start",
+        "lesson.prompting",
+        "profile.astra",
+        "routine.daily-focus"
+      ]
+    },
+    {
+      "id": "path.builder",
+      "title": {
+        "de": "Builder: Workflows, Skills und Apps",
+        "en": "Builder: Workflows, skills and apps"
+      },
+      "items": [
+        "lesson.agentic-workflows",
+        "lesson.skills",
+        "lesson.apps-github",
+        "workflow.engineering"
+      ]
+    },
+    {
+      "id": "path.creator",
+      "title": {
+        "de": "Creator: Design, Content und Open Source",
+        "en": "Creator: Design, content and open source"
+      },
+      "items": [
+        "lesson.design-system",
+        "lesson.open-source",
+        "skill.ui-design",
+        "skill.documentation"
+      ]
+    }
+  ]
+}

@@ -8,8 +8,8 @@ Dokumentation · Open-Source-App · Agentic Workflows · AI Routines · Skills �
 
 </div>
 
-> **Status:** Phase 1 Foundation implementiert: MIT-Lizenz, DE/EN,
-> Content Model, Design Tokens und Web/PWA-MVP mit 53 Inhalten.
+> **Status:** Phase 1–4 implementiert: MIT, DE/EN, Design System,
+> Content Core, Catalogs und Web/PWA mit 53 vertieften Inhalten.
 > Muse App ist als Ziel bestätigt und folgt als eigene Phase.
 
 ## Ziel

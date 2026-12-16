@@ -16,5 +16,18 @@
   "minutes": "Min.",
   "check": "Check",
   "close": "Schließen",
-  "empty": "Keine Inhalte gefunden."
+  "empty": "Keine Inhalte gefunden.",
+  "objectives": "Lernziele",
+  "steps": "Schritte",
+  "example": "Beispiel",
+  "quiz": "Quiz",
+  "inputs": "Inputs",
+  "outputs": "Outputs",
+  "gates": "Gates",
+  "prompt": "Prompt-Vorlage",
+  "copy": "Prompt kopieren",
+  "copied": "Kopiert",
+  "correct": "Richtig. Evidenz schlägt Behauptung.",
+  "wrong": "Nicht ganz. Prüfe die Evidenz-Anforderung.",
+  "paths": "Lernpfade"
 }

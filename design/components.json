@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "components": [
+    {
+      "id": "hero",
+      "name": "Hero",
+      "purpose": "Title, value proposition and primary search"
+    },
+    {
+      "id": "toolbar",
+      "name": "Toolbar",
+      "purpose": "Search, filters, language and theme"
+    },
+    {
+      "id": "progress",
+      "name": "Progress",
+      "purpose": "Completed items and percentage"
+    },
+    {
+      "id": "card",
+      "name": "Content Card",
+      "purpose": "Type, title, summary, level and duration"
+    },
+    {
+      "id": "detail-dialog",
+      "name": "Detail Dialog",
+      "purpose": "Objectives, steps, example, quiz, gates and prompt"
+    },
+    {
+      "id": "badge",
+      "name": "Badge",
+      "purpose": "Content type and status"
+    },
+    {
+      "id": "quiz",
+      "name": "Quiz",
+      "purpose": "Immediate answer feedback"
+    },
+    {
+      "id": "footer",
+      "name": "Footer",
+      "purpose": "Repository, plan and license links"
+    }
+  ],
+  "accessibility": [
+    "Keyboard focus visible",
+    "48px minimum touch targets",
+    "Labels for controls",
+    "Dark and light themes",
+    "Reduced motion support",
+    "Dialog close action",
+    "Text remains readable at 200% zoom"
+  ]
+}

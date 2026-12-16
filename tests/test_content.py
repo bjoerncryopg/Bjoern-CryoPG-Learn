@@ -16,6 +16,14 @@ class ContentTests(unittest.TestCase):
         self.assertEqual(len(catalog["items"]), 53)
         self.assertEqual(catalog["license"], "MIT")
 
+    def test_deepened_catalog_fields(self):
+        catalog = json.loads((ROOT / "data/catalog.json").read_text(encoding="utf-8"))
+        self.assertEqual(catalog["schema_version"], 2)
+        for item in catalog["items"]:
+            self.assertGreaterEqual(len(item["steps"]["de"]), 5)
+            self.assertIn("prompt", item)
+            self.assertEqual(len(item["quiz"]["options"]["en"]), 3)
+
     def test_pwa_files_exist(self):
         for name in ("index.html", "styles.css", "app.js", "manifest.webmanifest", "service-worker.js"):
             self.assertTrue((ROOT / name).exists(), name)

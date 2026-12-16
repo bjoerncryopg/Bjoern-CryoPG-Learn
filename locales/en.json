@@ -16,5 +16,18 @@
   "minutes": "min",
   "check": "Check",
   "close": "Close",
-  "empty": "No content found."
+  "empty": "No content found.",
+  "objectives": "Objectives",
+  "steps": "Steps",
+  "example": "Example",
+  "quiz": "Quiz",
+  "inputs": "Inputs",
+  "outputs": "Outputs",
+  "gates": "Gates",
+  "prompt": "Prompt template",
+  "copy": "Copy prompt",
+  "copied": "Copied",
+  "correct": "Correct. Evidence beats claims.",
+  "wrong": "Not quite. Check the evidence requirement.",
+  "paths": "Learning paths"
 }

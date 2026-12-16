@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "project": "Bjoern CryoPG Learn",
   "languages": [
     "de",
@@ -31,6 +31,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Start mit Muse sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Getting started with Muse safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Start mit Muse für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Getting started with Muse for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Start mit Muse?",
+          "en": "What is the most important evidence for Getting started with Muse?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Start mit Muse. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Getting started with Muse. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -57,6 +148,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Prompting mit Output-Contract sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Prompting with an output contract safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Prompting mit Output-Contract für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Prompting with an output contract for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Prompting mit Output-Contract?",
+          "en": "What is the most important evidence for Prompting with an output contract?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Prompting mit Output-Contract. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Prompting with an output contract. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -83,6 +265,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Agentic Workflows sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Agentic workflows safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Agentic Workflows für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Agentic workflows for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Agentic Workflows?",
+          "en": "What is the most important evidence for Agentic workflows?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Agentic Workflows. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Agentic workflows. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -109,6 +382,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "AI Routines sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply AI routines safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze AI Routines für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use AI routines for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei AI Routines?",
+          "en": "What is the most important evidence for AI routines?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für AI Routines. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for AI routines. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -135,6 +499,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Skills bauen sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Building skills safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Skills bauen für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Building skills for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Skills bauen?",
+          "en": "What is the most important evidence for Building skills?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Skills bauen. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Building skills. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -161,6 +616,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Profiles & Teams sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Profiles & teams safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Profiles & Teams für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Profiles & teams for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Profiles & Teams?",
+          "en": "What is the most important evidence for Profiles & teams?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Profiles & Teams. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Profiles & teams. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -187,6 +733,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Design System sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Design system safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Design System für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Design system for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Design System?",
+          "en": "What is the most important evidence for Design system?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Design System. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Design system. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -213,6 +850,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Apps & GitHub sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Apps & GitHub safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Apps & GitHub für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Apps & GitHub for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Apps & GitHub?",
+          "en": "What is the most important evidence for Apps & GitHub?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Apps & GitHub. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Apps & GitHub. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -239,6 +967,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Open Source sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Open source safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Open Source für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Open source for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Open Source?",
+          "en": "What is the most important evidence for Open source?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Open Source. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Open source. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -266,6 +1085,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Mission Control sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Mission Control safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Mission Control für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Mission Control for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Mission Control?",
+          "en": "What is the most important evidence for Mission Control?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Mission Control. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Mission Control. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -293,6 +1203,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Research & Evidence sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Research & Evidence safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Research & Evidence für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Research & Evidence for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Research & Evidence?",
+          "en": "What is the most important evidence for Research & Evidence?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Research & Evidence. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Research & Evidence. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -320,6 +1321,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Engineering Delivery sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Engineering Delivery safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Engineering Delivery für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Engineering Delivery for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Engineering Delivery?",
+          "en": "What is the most important evidence for Engineering Delivery?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Engineering Delivery. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Engineering Delivery. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -347,6 +1439,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Bugfix & Incident sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Bugfix & Incident safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Bugfix & Incident für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Bugfix & Incident for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Bugfix & Incident?",
+          "en": "What is the most important evidence for Bugfix & Incident?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Bugfix & Incident. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Bugfix & Incident. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -374,6 +1557,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Code Review sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Code Review safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Code Review für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Code Review for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Code Review?",
+          "en": "What is the most important evidence for Code Review?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Code Review. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Code Review. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -401,6 +1675,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Documentation Forge sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Documentation Forge safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Documentation Forge für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Documentation Forge for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Documentation Forge?",
+          "en": "What is the most important evidence for Documentation Forge?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Documentation Forge. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Documentation Forge. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -428,6 +1793,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Design & UX sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Design & UX safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Design & UX für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Design & UX for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Design & UX?",
+          "en": "What is the most important evidence for Design & UX?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Design & UX. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Design & UX. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -455,6 +1911,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Security Review sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Security Review safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Security Review für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Security Review for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Security Review?",
+          "en": "What is the most important evidence for Security Review?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Security Review. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Security Review. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -482,6 +2029,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Release Gate sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Release Gate safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Release Gate für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Release Gate for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Release Gate?",
+          "en": "What is the most important evidence for Release Gate?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Release Gate. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Release Gate. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -509,6 +2147,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Data & Analytics sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Data & Analytics safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Data & Analytics für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Data & Analytics for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Data & Analytics?",
+          "en": "What is the most important evidence for Data & Analytics?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Data & Analytics. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Data & Analytics. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -536,6 +2265,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Content & Social sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Content & Social safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Content & Social für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Content & Social for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Content & Social?",
+          "en": "What is the most important evidence for Content & Social?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Content & Social. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Content & Social. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -563,6 +2383,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Support & Handover sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Support & Handover safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Support & Handover für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Support & Handover for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Support & Handover?",
+          "en": "What is the most important evidence for Support & Handover?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Support & Handover. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Support & Handover. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -589,6 +2500,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Daily Focus sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Daily Focus safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Daily Focus für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Daily Focus for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Daily Focus?",
+          "en": "What is the most important evidence for Daily Focus?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Daily Focus. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Daily Focus. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -615,6 +2617,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Weekly Review sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Weekly Review safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Weekly Review für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Weekly Review for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Weekly Review?",
+          "en": "What is the most important evidence for Weekly Review?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Weekly Review. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Weekly Review. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -641,6 +2734,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Learning Session sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Learning Session safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Learning Session für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Learning Session for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Learning Session?",
+          "en": "What is the most important evidence for Learning Session?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Learning Session. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Learning Session. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -667,6 +2851,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Project Kickoff sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Project Kickoff safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Project Kickoff für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Project Kickoff for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Project Kickoff?",
+          "en": "What is the most important evidence for Project Kickoff?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Project Kickoff. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Project Kickoff. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -693,6 +2968,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Build & Verify sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Build & Verify safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Build & Verify für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Build & Verify for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Build & Verify?",
+          "en": "What is the most important evidence for Build & Verify?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Build & Verify. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Build & Verify. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -719,6 +3085,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Content Routine sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Content Routine safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Content Routine für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Content Routine for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Content Routine?",
+          "en": "What is the most important evidence for Content Routine?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Content Routine. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Content Routine. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -745,6 +3202,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Inbox Triage sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Inbox Triage safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Inbox Triage für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Inbox Triage for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Inbox Triage?",
+          "en": "What is the most important evidence for Inbox Triage?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Inbox Triage. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Inbox Triage. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -771,6 +3319,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Retrospective sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Retrospective safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Retrospective für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Retrospective for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Retrospective?",
+          "en": "What is the most important evidence for Retrospective?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Retrospective. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Retrospective. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -797,6 +3436,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Mission Planning sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Mission Planning safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Mission Planning für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Mission Planning for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Mission Planning?",
+          "en": "What is the most important evidence for Mission Planning?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Mission Planning. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Mission Planning. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -823,6 +3553,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Research sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Research safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Research für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Research for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Research?",
+          "en": "What is the most important evidence for Research?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Research. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Research. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -849,6 +3670,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Code Review sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Code Review safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Code Review für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Code Review for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Code Review?",
+          "en": "What is the most important evidence for Code Review?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Code Review. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Code Review. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -875,6 +3787,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Documentation sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Documentation safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Documentation für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Documentation for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Documentation?",
+          "en": "What is the most important evidence for Documentation?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Documentation. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Documentation. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -901,6 +3904,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "UI Design sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply UI Design safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze UI Design für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use UI Design for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei UI Design?",
+          "en": "What is the most important evidence for UI Design?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für UI Design. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for UI Design. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -927,6 +4021,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Security Review sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Security Review safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Security Review für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Security Review for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Security Review?",
+          "en": "What is the most important evidence for Security Review?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Security Review. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Security Review. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -953,6 +4138,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Testing sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Testing safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Testing für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Testing for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Testing?",
+          "en": "What is the most important evidence for Testing?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Testing. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Testing. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -979,6 +4255,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Data Analysis sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Data Analysis safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Data Analysis für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Data Analysis for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Data Analysis?",
+          "en": "What is the most important evidence for Data Analysis?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Data Analysis. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Data Analysis. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1005,6 +4372,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Prompt Optimization sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Prompt Optimization safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Prompt Optimization für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Prompt Optimization for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Prompt Optimization?",
+          "en": "What is the most important evidence for Prompt Optimization?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Prompt Optimization. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Prompt Optimization. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1031,6 +4489,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Translation sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Translation safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Translation für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Translation for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Translation?",
+          "en": "What is the most important evidence for Translation?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Translation. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Translation. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1057,6 +4606,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Release sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Release safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Release für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Release for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Release?",
+          "en": "What is the most important evidence for Release?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Release. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Release. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1083,6 +4723,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "Support sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply Support safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze Support für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use Support for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei Support?",
+          "en": "What is the most important evidence for Support?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für Support. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for Support. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1109,6 +4840,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "ASTRA sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply ASTRA safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze ASTRA für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use ASTRA for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei ASTRA?",
+          "en": "What is the most important evidence for ASTRA?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für ASTRA. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for ASTRA. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1135,6 +4957,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "ATLAS sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply ATLAS safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze ATLAS für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use ATLAS for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei ATLAS?",
+          "en": "What is the most important evidence for ATLAS?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für ATLAS. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for ATLAS. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1161,6 +5074,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "BUILDER sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply BUILDER safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze BUILDER für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use BUILDER for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei BUILDER?",
+          "en": "What is the most important evidence for BUILDER?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für BUILDER. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for BUILDER. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1187,6 +5191,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "PROBE sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply PROBE safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze PROBE für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use PROBE for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei PROBE?",
+          "en": "What is the most important evidence for PROBE?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für PROBE. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for PROBE. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1213,6 +5308,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "VERITAS sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply VERITAS safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze VERITAS für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use VERITAS for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei VERITAS?",
+          "en": "What is the most important evidence for VERITAS?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für VERITAS. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for VERITAS. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1239,6 +5425,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "SENTINEL sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply SENTINEL safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze SENTINEL für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use SENTINEL for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei SENTINEL?",
+          "en": "What is the most important evidence for SENTINEL?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für SENTINEL. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for SENTINEL. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1265,6 +5542,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "PIXEL sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply PIXEL safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze PIXEL für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use PIXEL for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei PIXEL?",
+          "en": "What is the most important evidence for PIXEL?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für PIXEL. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for PIXEL. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1291,6 +5659,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "UX sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply UX safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze UX für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use UX for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei UX?",
+          "en": "What is the most important evidence for UX?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für UX. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for UX. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1317,6 +5776,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "DOCFORGE sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply DOCFORGE safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze DOCFORGE für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use DOCFORGE for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei DOCFORGE?",
+          "en": "What is the most important evidence for DOCFORGE?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für DOCFORGE. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for DOCFORGE. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1343,6 +5893,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "CURATOR sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply CURATOR safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze CURATOR für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use CURATOR for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei CURATOR?",
+          "en": "What is the most important evidence for CURATOR?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für CURATOR. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for CURATOR. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1369,6 +6010,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "CHRONOS sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply CHRONOS safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze CHRONOS für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use CHRONOS for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei CHRONOS?",
+          "en": "What is the most important evidence for CHRONOS?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für CHRONOS. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for CHRONOS. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     },
     {
@@ -1395,6 +6127,97 @@
       "check": {
         "de": "Kannst du Ziel, nächsten Schritt und Nachweis in einem Satz nennen?",
         "en": "Can you state the goal, next step and evidence in one sentence?"
+      },
+      "objectives": {
+        "de": [
+          "SUPPORT sicher anwenden",
+          "Ergebnis messbar prüfen",
+          "Nächsten Schritt begründen"
+        ],
+        "en": [
+          "Apply SUPPORT safely",
+          "Check the result measurably",
+          "Justify the next step"
+        ]
+      },
+      "steps": {
+        "de": [
+          "Ziel und Scope klären",
+          "Inputs und Annahmen prüfen",
+          "Kleinsten sinnvollen Schritt ausführen",
+          "Ergebnis mit Test oder Quelle verifizieren",
+          "Evidenz und nächsten Schritt dokumentieren"
+        ],
+        "en": [
+          "Clarify goal and scope",
+          "Check inputs and assumptions",
+          "Execute the smallest useful step",
+          "Verify with a test or source",
+          "Document evidence and next step"
+        ]
+      },
+      "example": {
+        "de": "Beispiel: Nutze SUPPORT für ein kleines eigenes Projekt und halte Ziel, Vorgehen und Nachweis fest.",
+        "en": "Example: Use SUPPORT for a small project of your own and record goal, approach and evidence."
+      },
+      "quiz": {
+        "question": {
+          "de": "Was ist der wichtigste Nachweis bei SUPPORT?",
+          "en": "What is the most important evidence for SUPPORT?"
+        },
+        "options": {
+          "de": [
+            "Ein geprüftes Ergebnis mit Quelle oder Test",
+            "Eine ungeprüfte Behauptung",
+            "Ein möglichst langer Prompt"
+          ],
+          "en": [
+            "A verified result with a source or test",
+            "An unchecked claim",
+            "The longest possible prompt"
+          ]
+        },
+        "answer": 0
+      },
+      "inputs": {
+        "de": [
+          "Ziel",
+          "Kontext",
+          "Constraints"
+        ],
+        "en": [
+          "Goal",
+          "Context",
+          "Constraints"
+        ]
+      },
+      "outputs": {
+        "de": [
+          "Ergebnis",
+          "Evidenz",
+          "Nächster Schritt"
+        ],
+        "en": [
+          "Result",
+          "Evidence",
+          "Next step"
+        ]
+      },
+      "gates": {
+        "de": [
+          "Scope bestätigt",
+          "Test oder Quelle vorhanden",
+          "Offene Punkte markiert"
+        ],
+        "en": [
+          "Scope confirmed",
+          "Test or source available",
+          "Open points marked"
+        ]
+      },
+      "prompt": {
+        "de": "Rolle: Spezialist für SUPPORT. Ziel: [Ziel]. Inputs: [Kontext]. Vorgehen: in Stages arbeiten, Annahmen markieren, Ergebnis verifizieren. Output: Ergebnis, Evidenz, offener Punkt, nächster Schritt.",
+        "en": "Role: Specialist for SUPPORT. Goal: [goal]. Inputs: [context]. Procedure: work in stages, mark assumptions, verify the result. Output: result, evidence, open point, next step."
       }
     }
   ]

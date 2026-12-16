@@ -24,9 +24,18 @@ def validate() -> list[str]:
             errors.append(f"{item.get('id')}: invalid type")
         else:
             counts[item["type"]] += 1
-        for field in ("title", "summary", "body", "check"):
+        for field in ("title", "summary", "body", "check", "example", "prompt"):
             if set(item.get(field, {})) != LANGS:
                 errors.append(f"{item.get('id')}: {field} must have de+en")
+        for field in ("objectives", "steps", "inputs", "outputs", "gates"):
+            value = item.get(field, {})
+            if set(value) != LANGS or any(len(value.get(lang, [])) < 3 for lang in LANGS):
+                errors.append(f"{item.get('id')}: {field} needs 3+ de+en entries")
+        quiz = item.get("quiz", {})
+        if set(quiz.get("question", {})) != LANGS or set(quiz.get("options", {})) != LANGS:
+            errors.append(f"{item.get('id')}: quiz must have de+en")
+        elif not (0 <= quiz.get("answer", -1) < len(quiz["options"]["de"])):
+            errors.append(f"{item.get('id')}: quiz answer out of range")
     for kind, count in counts.items():
         if count == 0:
             errors.append(f"missing content type: {kind}")
@@ -38,6 +47,16 @@ def validate() -> list[str]:
         errors.append("locale keys differ between de and en")
     if not (ROOT / "LICENSE").exists():
         errors.append("LICENSE missing")
+    paths = json.loads((ROOT / "data/learning-paths.json").read_text(encoding="utf-8"))["paths"]
+    known = set(ids)
+    if len(paths) != 3 or any(not set(path["items"]) <= known for path in paths):
+        errors.append("learning paths must reference known items")
+    glossary = json.loads((ROOT / "data/glossary.json").read_text(encoding="utf-8"))["terms"]
+    if len(glossary) < 10:
+        errors.append("glossary needs at least 10 terms")
+    components = json.loads((ROOT / "design/components.json").read_text(encoding="utf-8"))
+    if len(components["components"]) < 8 or len(components["accessibility"]) < 6:
+        errors.append("design registry incomplete")
     return errors
 
 
