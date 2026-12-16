@@ -33,6 +33,10 @@ Skills, Profilen und Muse-Apps führt — mit Dokumentation, interaktiven
 | Learning Content | Kurse, Lektionen, Challenges, Quizzes, Projekte |
 | Multilingual | DE/EN zuerst, weitere Sprachen über Locale-Dateien |
 
+## Live PWA
+
+GitHub Pages: https://bjoerncryopg.github.io/Bjoern-CryoPG-Learn/
+
 ## ASTRA-Plan
 
 Der vollständige, evidenzgebundene Missionsplan steht in
